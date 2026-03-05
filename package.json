@@ -1,0 +1,47 @@
+{
+  "name": "rehype-auto-internal-links",
+  "version": "0.1.0",
+  "description": "Rehype plugin that auto-converts keywords to internal links — ideal for content sites, wikis, and documentation",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./build-keyword-map": "./utils/build-keyword-map.js"
+  },
+  "files": [
+    "index.js",
+    "utils/"
+  ],
+  "scripts": {
+    "test": "node --test test/index.test.js"
+  },
+  "keywords": [
+    "rehype",
+    "rehype-plugin",
+    "unified",
+    "astro",
+    "internal-links",
+    "autolink",
+    "seo",
+    "markdown",
+    "content"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "unist-util-visit": ">=5.0.0"
+  },
+  "devDependencies": {
+    "rehype-parse": "^9.0.0",
+    "rehype-stringify": "^10.0.0",
+    "unified": "^11.0.0",
+    "unist-util-visit": "^5.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/adseeker/rehype-auto-internal-links"
+  },
+  "homepage": "https://github.com/adseeker/rehype-auto-internal-links#readme",
+  "bugs": {
+    "url": "https://github.com/adseeker/rehype-auto-internal-links/issues"
+  }
+}
